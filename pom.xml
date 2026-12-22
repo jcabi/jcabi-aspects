@@ -60,6 +60,7 @@
     </site>
   </distributionManagement>
   <properties>
+    <maven-surefire.version>3.7.0</maven-surefire.version>
     <versions-maven-plugin.version>2.26.0</versions-maven-plugin.version>
   </properties>
   <dependencyManagement>
@@ -146,6 +147,11 @@
     <pluginManagement>
       <plugins>
         <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-surefire-plugin</artifactId>
+          <version>${maven-surefire.version}</version>
+        </plugin>
+        <plugin>
           <groupId>org.codehaus.mojo</groupId>
           <artifactId>versions-maven-plugin</artifactId>
           <version>${versions-maven-plugin.version}</version>
@@ -231,6 +237,11 @@
       <id>site</id>
       <reporting>
         <plugins>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-surefire-report-plugin</artifactId>
+            <version>${maven-surefire.version}</version>
+          </plugin>
           <plugin>
             <groupId>org.codehaus.mojo</groupId>
             <artifactId>versions-maven-plugin</artifactId>
