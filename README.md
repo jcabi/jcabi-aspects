@@ -7,7 +7,7 @@
 [![mvn](https://github.com/jcabi/jcabi-aspects/actions/workflows/mvn.yml/badge.svg)](https://github.com/jcabi/jcabi-aspects/actions/workflows/mvn.yml)
 [![PDD status](https://www.0pdd.com/svg?name=jcabi/jcabi-aspects)](https://www.0pdd.com/p?name=jcabi/jcabi-aspects)
 [![Javadoc](https://javadoc.io/badge/com.jcabi/jcabi-aspects.svg)](https://www.javadoc.io/doc/com.jcabi/jcabi-aspects)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.jcabi/jcabi-aspects/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.jcabi/jcabi-aspects)
+[![Maven Central](https://img.shields.io/maven-central/v/com.jcabi/jcabi-aspects)](https://central.sonatype.com/artifact/com.jcabi/jcabi-aspects)
 [![codecov](https://codecov.io/gh/jcabi/jcabi-aspects/branch/master/graph/badge.svg)](https://codecov.io/gh/jcabi/jcabi-aspects)
 
 More details are here: [aspects.jcabi.com](https://aspects.jcabi.com/index.html)
